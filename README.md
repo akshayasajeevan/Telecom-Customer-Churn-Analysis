@@ -52,10 +52,10 @@ Telecom-Customer-Churn-Analysis/
 │   ├── Customer Signup Trend.png
 │   ├── Monthly Charges Distribution.png
 │   ├── Monthly Charges vs Churn.png
-│   ├── Numerical Feature Correlation.png
+│   ├── Numerical Feature Correlation.png 
+│   ├── Power BI-Dashboard.png
 │   ├── Tenure Distribution.png
-│   ├── Tenure vs Churn.png
-│   └── Power BI-Dashboard.png
+│   └── Tenure vs Churn.png
 │
 ├── Telecom Customer Churn Analysis.ipynb
 ├── Telecom Customer Churn Analysis.pbix
