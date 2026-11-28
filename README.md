@@ -2,11 +2,11 @@
 
 ## 📌 Project Overview
 
-Telecom Customer Churn Analysis is a Python-based data analytics project focused on understanding customer behavior and identifying patterns associated with customer churn.
+Telecom Customer Churn Analysis is a data analytics project focused on understanding customer behavior, identifying churn patterns, and exploring factors associated with customer retention.
 
-The project covers data cleaning, preprocessing, feature transformation, exploratory data analysis (EDA), and data visualization. It explores customer information such as tenure, contract type, payment method, internet service, and charges to identify factors associated with customer retention.
+The project involves data cleaning, preprocessing, feature transformation, exploratory data analysis (EDA), and data visualization using Python. It also includes an interactive Power BI dashboard to present key performance indicators and customer churn insights.
 
-The goal is to generate meaningful insights and business recommendations that can help improve customer retention.
+The analysis explores customer information such as tenure, contract type, payment method, internet service, and charges to generate meaningful insights and business recommendations that can help improve customer retention.
 
 ## 🎯 Project Objectives
 
@@ -16,6 +16,7 @@ The goal is to generate meaningful insights and business recommendations that ca
 - Analyze churn based on contract type, payment method, internet service, and tenure.
 - Examine customer signup trends.
 - Generate business insights and recommendations to help reduce customer churn.
+- Present key findings through an interactive Power BI dashboard.
 
 ## 🛠️ Tools & Technologies
 
@@ -57,7 +58,7 @@ Telecom-Customer-Churn-Analysis/
 │   └── Power BI-Dashboard.png
 │
 ├── Telecom Customer Churn Analysis.ipynb
-├── Telecom-Customer-Churn-Analysis.pbix
+├── Telecom Customer Churn Analysis.pbix
 ├── requirements.txt
 └── README.md
 ```
@@ -147,7 +148,7 @@ Based on the analysis, the following recommendations may help improve customer r
 - **Continuous Monitoring:** Perform regular churn analysis to identify changes in customer behavior.
 - **Customer Tenure:** Pay attention to established customers, as this group has the highest churn rate in the analysis. Provide suitable support and retention offers.
 
-## 📊 Visualizations
+## 📊 Python Visualizations
 
 A total of 10 visualizations were created using Matplotlib and Seaborn to explore customer behavior, identify churn patterns, and understand factors associated with customer retention.
 
@@ -169,15 +170,15 @@ A violin plot comparing the distribution of monthly charges between churned and 
 
 ![Monthly Charges vs Churn](images/Monthly%20Charges%20vs%20Churn.png)
 
-*The remaining visualizations are available in the [`images`](images/) folder.*
+*The remaining Python visualizations are available in the [`images`](images/) folder.*
 
 ## 📊 Power BI Dashboard & Business Insights
 
-An interactive Power BI dashboard was developed to present the customer churn analysis through key performance indicators, interactive filters, and visual reports.
+An interactive Power BI dashboard was developed to present customer churn analysis through key performance indicators, interactive filters, and visual reports.
 
 ### Dashboard Preview
 
-[Download Power BI Dashboard](Telecom%20Customer%20Churn%20Analysis.pbix)
+![Telecom Customer Churn Analysis - Power BI Dashboard](images/Power%20BI-Dashboard.png)
 
 ### Key Performance Indicators
 
@@ -190,7 +191,7 @@ An interactive Power BI dashboard was developed to present the customer churn an
 
 ### Interactive Filters
 
-The dashboard includes slicers that allow users to explore customer churn based on:
+The dashboard includes interactive slicers that allow users to explore customer churn based on:
 
 - Contract
 - Internet Service
@@ -198,10 +199,10 @@ The dashboard includes slicers that allow users to explore customer churn based 
 
 ### Dashboard Visualizations
 
-The dashboard contains six visualizations:
+The Power BI dashboard contains six visualizations:
 
 1. Churn by Contract Type
-2. Churned Customers by Payment Method
+2. Churn by Payment Method
 3. Churn by Tenure Group
 4. Customer Distribution by Internet Service
 5. Monthly Customer Signup Trend
@@ -209,7 +210,9 @@ The dashboard contains six visualizations:
 
 ### Power BI Report
 
-[Download the Power BI Dashboard (.pbix)](Telecom-Customer-Churn-Analysis.pbix)
+The complete interactive Power BI report is available below.
+
+[**Download Power BI Dashboard (.pbix)**](Telecom%20Customer%20Churn%20Analysis.pbix)
 
 ## ⚙️ Installation & Requirements
 
@@ -241,9 +244,9 @@ jupyter notebook
 
 This project provided practical experience in data cleaning, preprocessing, feature transformation, exploratory data analysis, and data visualization using Python.
 
-The analysis helped identify customer churn patterns and explore factors associated with customer retention. The Power BI dashboard presents the analysis through interactive visualizations and key performance indicators, making the results easier to explore and understand.
+The analysis helped identify customer churn patterns and explore factors associated with customer retention. The interactive Power BI dashboard presents the results through key performance indicators and visualizations, making customer churn insights easier to explore and understand.
 
-The findings and recommendations provide useful insights that may support better customer engagement and retention strategies.
+The findings and business recommendations provide useful insights that may support better customer engagement and retention strategies.
 
 ## 👩‍💻 Author
 
