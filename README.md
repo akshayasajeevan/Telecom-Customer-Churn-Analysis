@@ -2,21 +2,17 @@
 
 ## 📌 Project Overview
 
-Telecom Customer Churn Analysis is a data analytics project focused on understanding customer behavior, identifying churn patterns, and exploring factors associated with customer retention.
+Telecom Customer Churn Analysis is a data analytics project using Python and Power BI to understand customer behavior, identify churn patterns, and generate insights that support customer retention.
 
-The project involves data cleaning, preprocessing, feature transformation, exploratory data analysis (EDA), and data visualization using Python. It also includes an interactive Power BI dashboard to present key performance indicators and customer churn insights.
-
-The analysis explores customer information such as tenure, contract type, payment method, internet service, and charges to generate meaningful insights and business recommendations that can help improve customer retention.
+The project combines data cleaning, exploratory data analysis (EDA), data visualization, and interactive dashboard development to understand factors associated with customer churn.
 
 ## 🎯 Project Objectives
 
 - Analyze telecom customer data and understand customer behavior.
 - Identify customer churn patterns.
 - Explore factors associated with customer retention.
-- Analyze churn based on contract type, payment method, internet service, and tenure.
-- Examine customer signup trends.
-- Generate business insights and recommendations to help reduce customer churn.
-- Present key findings through an interactive Power BI dashboard.
+- Analyze churn based on contract, payment method, internet service, and tenure.
+- Generate business insights and recommendations to reduce customer loss.
 
 ## 🛠️ Tools & Technologies
 
@@ -63,13 +59,13 @@ Telecom-Customer-Churn-Analysis/
 └── README.md
 ```
 
-## 📁 Dataset Information
+## 📊 Dataset Information
 
 The dataset contains telecom customer information, including:
 
 - Customer details
 - Internet and service information
-- Contract types and payment methods
+- Contract type and payment methods
 - Customer tenure
 - Monthly and total charges
 - Signup dates
@@ -79,60 +75,47 @@ Both raw and cleaned datasets are available in CSV and Excel formats.
 
 ## 🔄 Project Workflow
 
-### 1. Data Loading & Inspection
-
+**1. Data Loading & Inspection**
 - Loaded the dataset using Pandas.
-- Examined the dataset shape, column names, and data types.
-- Reviewed descriptive statistics.
-- Checked for missing values and duplicate records.
+- Examined data shape, columns, data types, and missing values.
 
-### 2. Data Cleaning & Preprocessing
+**2. Data Cleaning & Preprocessing**
+- Handled missing values using median imputation.
+- Removed duplicate records.
+- Standardized categorical values.
+- Cleaned numerical columns containing currency symbols and commas.
+- Converted date columns into datetime format.
+- Removed unnecessary columns.
 
-- Handled selected numerical missing values using median imputation.
-- Identified and removed duplicate records.
-- Standardized inconsistent categorical values.
-- Removed unwanted currency symbols and commas from charge-related columns.
-- Converted columns into appropriate data types.
-- Converted signup dates into datetime format.
-- Removed an unnecessary column.
+**3. Outlier Detection & Handling**
+- Applied the IQR method to identify outliers.
+- Removed outliers from tenure and monthly charges.
 
-### 3. Outlier Detection & Handling
+**4. Data Transformation**
+- Created tenure groups.
+- Extracted signup year and month.
+- Prepared data for further analysis.
 
-- Used the Interquartile Range (IQR) method to identify potential outliers in selected numerical columns.
-- Applied IQR-based filtering to the `tenure` and `monthly_charges` columns.
-- Removed records that fell outside the calculated lower and upper limits for these columns.
+**5. Exploratory Data Analysis (EDA)**
+- Analyzed customer churn distribution.
+- Explored customer behavior and service patterns.
+- Examined relationships between customer features.
 
-### 4. Data Transformation
-
-- Created a `tenure_group` column to categorize customers based on tenure.
-- Extracted signup year and signup month from the signup date.
-- Used grouping and pivot table operations to organize data for analysis.
-
-### 5. Exploratory Data Analysis (EDA)
-
-- Analyzed overall customer churn distribution.
-- Examined churn across different contract types.
-- Compared churn patterns across payment methods and internet services.
-- Analyzed customer signup trends by year and month.
-- Explored monthly charges and customer tenure.
-- Studied relationships between numerical features and churn.
-
-### 6. Data Visualization
-
-Created 10 visualizations using Matplotlib and Seaborn to understand customer behavior and identify important churn patterns.
+**6. Data Visualization**
+- Created charts using Matplotlib and Seaborn to identify important patterns and insights.
 
 ## 📈 Key Findings & Insights
 
-- The dataset contains **19,712 customers**, of which **1,571 customers (7.97%)** have churned.
-- Customer signup numbers were highest in 2023 among the analyzed years.
-- The highest churn rate by signup year was observed in 2024 (8.47%).
-- August recorded the highest monthly churn rate (9.41%).
-- The two-year contract group had the highest churn rate among contract types (8.15%), although differences were small.
-- Fiber optic customers showed a slightly higher churn rate (8.07%) than DSL customers (7.85%).
-- Electronic check payments accounted for 45.1% of all churned customers.
-- Established customers showed the highest churn rate among the analyzed tenure groups (8.78%).
-- Churned and retained customers had the same median monthly charges (70.18).
-- Male and female customers have almost identical churn rates. Senior customers and customers with dependents show slightly higher churn rates, but the differences are small.
+- The cleaned dataset contains **19,712 customers**, with a churn rate of **7.97%**.
+- The highest number of customer signups occurred in **2023**.
+- The highest churn rate by signup year was recorded in **2024 (8.47%)**.
+- **August** recorded the highest monthly churn rate (9.41%), while April had the lowest (7.25%).
+- The **two-year contract** had the highest churn rate among contract types (8.15%), although differences were small.
+- Fiber optic customers had a churn rate of **8.07%**, slightly higher than DSL customers (7.85%).
+- Electronic check accounted for **45.1% of all churned customers**.
+- The established tenure group recorded the highest churn rate (8.78%).
+- Median monthly charges were the same for churned and retained customers (70.18).
+- Male and female customers showed nearly identical churn rates, while senior customers and customers with dependents showed slightly higher rates.
 
 *Note: These findings describe patterns in the analyzed dataset and do not establish cause-and-effect relationships.*
 
@@ -140,45 +123,39 @@ Created 10 visualizations using Matplotlib and Seaborn to understand customer be
 
 Based on the analysis, the following recommendations may help improve customer retention:
 
-- **Customer Engagement:** Introduce personalized offers and regular customer engagement activities.
-- **Payment Experience:** Review the electronic check payment experience and identify possible customer concerns.
-- **Service Quality:** Monitor internet service quality and customer satisfaction.
-- **Customer Retention:** Strengthen customer relationships through suitable retention strategies.
-- **Pricing Strategy:** Review pricing plans and provide suitable options based on customer needs.
-- **Continuous Monitoring:** Perform regular churn analysis to identify changes in customer behavior.
-- **Customer Tenure:** Pay attention to established customers, as this group has the highest churn rate in the analysis. Provide suitable support and retention offers.
+1. **Customer Engagement:** Introduce personalized offers and regular customer engagement activities.
+2. **Payment Experience:** Review payment options and simplify payment processes.
+3. **Service Quality:** Monitor internet service quality and customer satisfaction.
+4. **Customer Retention:** Strengthen customer relationship management and retention strategies.
+5. **Pricing Strategy:** Review pricing plans and provide suitable options based on customer needs.
+6. **Continuous Monitoring:** Regularly monitor churn patterns to identify changes in customer behavior.
+7. **Customer Tenure:** Pay attention to established customers, as this group showed the highest churn rate in the analysis.
 
 ## 📊 Python Visualizations
 
-A total of 10 visualizations were created using Matplotlib and Seaborn to explore customer behavior, identify churn patterns, and understand factors associated with customer retention.
+The following charts highlight selected insights from the Python analysis.
 
-### 1. Customer Signup Trend
+**1. Customer Signup Trend**
 
-A line chart showing customer signup trends over time.
+<img src="images/Customer%20Signup%20Trend.png" width="450">
 
-![Customer Signup Trend](images/Customer%20Signup%20Trend.png)
+**2. Churn by Contract Type**
 
-### 2. Churn by Contract Type
+<img src="images/Churn%20by%20Contract%20Type.png" width="450">
 
-A bar chart comparing customer churn across different contract types.
+**3. Monthly Charges vs Churn**
 
-![Churn by Contract Type](images/Churn%20by%20Contract%20Type.png)
+<img src="images/Monthly%20Charges%20vs%20Churn.png" width="450">
 
-### 3. Monthly Charges vs Churn
-
-A violin plot comparing the distribution of monthly charges between churned and retained customers.
-
-![Monthly Charges vs Churn](images/Monthly%20Charges%20vs%20Churn.png)
-
-*The remaining Python visualizations are available in the [`images`](images/) folder.*
+Additional visualizations are available in the `images/` folder.
 
 ## 📊 Power BI Dashboard & Business Insights
 
-An interactive Power BI dashboard was developed to present customer churn analysis through key performance indicators, interactive filters, and visual reports.
+An interactive Power BI dashboard was developed to present customer churn insights through key performance indicators, interactive filters, and visual reports.
 
 ### Dashboard Preview
 
-![Telecom Customer Churn Analysis - Power BI Dashboard](images/Power%20BI-Dashboard.png)
+<img src="images/Power%20BI-Dashboard.png" width="750">
 
 ### Key Performance Indicators
 
@@ -191,15 +168,11 @@ An interactive Power BI dashboard was developed to present customer churn analys
 
 ### Interactive Filters
 
-The dashboard includes interactive slicers that allow users to explore customer churn based on:
-
 - Contract
 - Internet Service
 - Payment Method
 
 ### Dashboard Visualizations
-
-The Power BI dashboard contains six visualizations:
 
 1. Churn by Contract Type
 2. Churn by Payment Method
@@ -208,11 +181,9 @@ The Power BI dashboard contains six visualizations:
 5. Monthly Customer Signup Trend
 6. Churn Rate by Internet Service
 
-### Power BI Report
+**Power BI Report**
 
-The complete interactive Power BI report is available below.
-
-[**Download Power BI Dashboard (.pbix)**](Telecom%20Customer%20Churn%20Analysis.pbix)
+[Download Power BI Dashboard (.pbix)](Telecom%20Customer%20Churn%20Analysis.pbix)
 
 ## ⚙️ Installation & Requirements
 
@@ -234,23 +205,24 @@ cd Telecom-Customer-Churn-Analysis
 pip install -r requirements.txt
 ```
 
-**4. Open Jupyter Notebook**
+**4. Open the Jupyter Notebook**
 
 ```bash
 jupyter notebook
 ```
 
+Open `Telecom Customer Churn Analysis.ipynb` to explore the analysis.
+
 ## 📝 Conclusion
 
-This project provided practical experience in data cleaning, preprocessing, feature transformation, exploratory data analysis, and data visualization using Python.
+This project demonstrates practical skills in data cleaning, exploratory data analysis, data visualization, and dashboard development using Python and Power BI.
 
-The analysis helped identify customer churn patterns and explore factors associated with customer retention. The interactive Power BI dashboard presents the results through key performance indicators and visualizations, making customer churn insights easier to explore and understand.
-
-The findings and business recommendations provide useful insights that may support better customer engagement and retention strategies.
+The analysis identifies customer churn patterns and explores factors associated with customer retention. The findings and recommendations provide useful insights to support data-driven business decisions.
 
 ## 👩‍💻 Author
 
-**Akshaya S**  
+**Akshaya S**
+
 B.Sc. Computer Science Graduate | Entry-Level Data Analyst
 
-- **GitHub:** [akshayasajeevan](https://github.com/akshayasajeevan)
+- GitHub: [akshayasajeevan](https://github.com/akshayasajeevan)
