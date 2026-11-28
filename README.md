@@ -177,7 +177,7 @@ An interactive Power BI dashboard was developed to present the customer churn an
 
 ### Dashboard Preview
 
-![Telecom Customer Churn Analysis Dashboard](images/Power BI-Dashboard.png)
+[Download Power BI Dashboard](Telecom%20Customer%20Churn%20Analysis.pbix)
 
 ### Key Performance Indicators
 
