@@ -54,7 +54,7 @@ Telecom-Customer-Churn-Analysis/
 │   ├── Numerical Feature Correlation.png
 │   ├── Tenure Distribution.png
 │   ├── Tenure vs Churn.png
-│   └── power-bi-dashboard.png
+│   └── Power BI-Dashboard.png
 │
 ├── Telecom Customer Churn Analysis.ipynb
 ├── Telecom-Customer-Churn-Analysis.pbix
@@ -177,7 +177,7 @@ An interactive Power BI dashboard was developed to present the customer churn an
 
 ### Dashboard Preview
 
-![Telecom Customer Churn Analysis Dashboard](images/power-bi-dashboard.png)
+![Telecom Customer Churn Analysis Dashboard](images/Power BI-Dashboard.png)
 
 ### Key Performance Indicators
 
