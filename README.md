@@ -33,8 +33,8 @@ The project combines data cleaning, exploratory data analysis (EDA), data visual
 Telecom-Customer-Churn-Analysis/
 │
 ├── cleaned_data/
-│   ├── telecom_churn_cleaned_csv.csv
-│   └── telecom_churn_cleaned_excel.xlsx
+│   ├── telecom_churn_cleaned.csv
+│   └── telecom_churn_cleaned.xlsx
 │
 ├── data/
 │   ├── Telecom Churn raw csv.csv
