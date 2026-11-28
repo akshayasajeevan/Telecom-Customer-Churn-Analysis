@@ -19,15 +19,16 @@ The goal is to generate meaningful insights and business recommendations that ca
 
 ## 🛠️ Tools & Technologies
 
-| Tool             | Purpose                        |
-| ---------------- | ------------------------------ |
-| Python           | Data analysis                  |
-| Jupyter Notebook | Development and analysis       |
-| Pandas           | Data cleaning and manipulation |
-| NumPy            | Numerical operations           |
-| Matplotlib       | Data visualization             |
-| Seaborn          | Statistical visualization      |
-| CSV & Excel      | Data storage and handling      |
+| Tool | Purpose |
+|---|---|
+| Python | Data analysis |
+| Jupyter Notebook | Development and analysis |
+| Pandas | Data cleaning and manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Power BI | Interactive dashboards and business reporting |
+| CSV & Excel | Data storage and handling |
 
 ## 📂 Project Structure
 
@@ -52,9 +53,11 @@ Telecom-Customer-Churn-Analysis/
 │   ├── Monthly Charges vs Churn.png
 │   ├── Numerical Feature Correlation.png
 │   ├── Tenure Distribution.png
-│   └── Tenure vs Churn.png
+│   ├── Tenure vs Churn.png
+│   └── power-bi-dashboard.png
 │
 ├── Telecom Customer Churn Analysis.ipynb
+├── Telecom-Customer-Churn-Analysis.pbix
 ├── requirements.txt
 └── README.md
 ```
@@ -168,6 +171,46 @@ A violin plot comparing the distribution of monthly charges between churned and 
 
 *The remaining visualizations are available in the [`images`](images/) folder.*
 
+## 📊 Power BI Dashboard & Business Insights
+
+An interactive Power BI dashboard was developed to present the customer churn analysis through key performance indicators, interactive filters, and visual reports.
+
+### Dashboard Preview
+
+![Telecom Customer Churn Analysis Dashboard](images/power-bi-dashboard.png)
+
+### Key Performance Indicators
+
+| Metric | Value |
+|---|---:|
+| Total Customers | 19,712 |
+| Churn Rate | 7.97% |
+| Churned Customers | 1,571 |
+| Retained Customers | 18,141 |
+
+### Interactive Filters
+
+The dashboard includes slicers that allow users to explore customer churn based on:
+
+- Contract
+- Internet Service
+- Payment Method
+
+### Dashboard Visualizations
+
+The dashboard contains six visualizations:
+
+1. Churn by Contract Type
+2. Churned Customers by Payment Method
+3. Churn by Tenure Group
+4. Customer Distribution by Internet Service
+5. Monthly Customer Signup Trend
+6. Churn Rate by Internet Service
+
+### Power BI Report
+
+[Download the Power BI Dashboard (.pbix)](Telecom-Customer-Churn-Analysis.pbix)
+
 ## ⚙️ Installation & Requirements
 
 **1. Clone the repository**
@@ -198,11 +241,13 @@ jupyter notebook
 
 This project provided practical experience in data cleaning, preprocessing, feature transformation, exploratory data analysis, and data visualization using Python.
 
-The analysis helped identify customer churn patterns and explore factors associated with customer retention. The findings and recommendations provide useful insights that may support better customer engagement and retention strategies.
+The analysis helped identify customer churn patterns and explore factors associated with customer retention. The Power BI dashboard presents the analysis through interactive visualizations and key performance indicators, making the results easier to explore and understand.
+
+The findings and recommendations provide useful insights that may support better customer engagement and retention strategies.
 
 ## 👩‍💻 Author
 
-**Akshaya S**
+**Akshaya S**  
 B.Sc. Computer Science Graduate | Entry-Level Data Analyst
 
 - **GitHub:** [akshayasajeevan](https://github.com/akshayasajeevan)
