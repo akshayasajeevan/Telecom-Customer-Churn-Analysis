@@ -53,10 +53,10 @@ Telecom-Customer-Churn-Analysis/
 │   ├── Tenure Distribution.png
 │   └── Tenure vs Churn.png
 │
+├── README.md
 ├── Telecom Customer Churn Analysis.ipynb
 ├── Telecom Customer Churn Analysis.pbix
-├── requirements.txt
-└── README.md
+└── requirements.txt
 ```
 
 ## 📊 Dataset Information
