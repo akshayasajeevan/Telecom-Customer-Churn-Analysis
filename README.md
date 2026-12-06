@@ -185,6 +185,11 @@ An interactive Power BI dashboard was developed to present customer churn insigh
 
 [Download Power BI Dashboard (.pbix)](Telecom%20Customer%20Churn%20Analysis.pbix)
 
+## 📑 Project Presentation
+
+- [View Final Presentation (PDF)](presentation/Telecom_Customer_Churn_Analysis_Final_PPT.pdf)
+- [Download PowerPoint (PPTX)](presentation/Telecom_Customer_Churn_Analysis_Final_PPT.pptx)
+
 ## ⚙️ Installation & Requirements
 
 **1. Clone the repository**
