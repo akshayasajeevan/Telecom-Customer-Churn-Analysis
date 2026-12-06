@@ -53,6 +53,10 @@ Telecom-Customer-Churn-Analysis/
 │   ├── Tenure Distribution.png
 │   └── Tenure vs Churn.png
 │
+├── presentation/
+│   ├── Telecom_Customer_Churn_Analysis_Final_PPT.pdf
+│   └── Telecom_Customer_Churn_Analysis_Final_PPT.pptx
+│
 ├── README.md
 ├── Telecom Customer Churn Analysis.ipynb
 ├── Telecom Customer Churn Analysis.pbix
